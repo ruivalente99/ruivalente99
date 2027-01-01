@@ -1,6 +1,6 @@
 <img alt="rui@github — neofetch" src="assets/neofetch.svg" width="780">
 
-Frontend engineer at **Xelerate | Tecehm**, master's student, Portugal.
+Frontend engineer at **Xelerate | Techem**, master's student, Portugal.
 Mostly TypeScript, on the edge of React and tooling.
 
 | | |
