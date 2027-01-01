@@ -130,7 +130,7 @@
   <line x1="324" y1="114" x2="467" y2="114" stroke="var(--muted)"/>
 
   <text x="324" y="138" class="k">OS</text><text x="416" y="138" class="v">GitHub 8.1 LTS (ruivalente99)</text>
-  <text x="324" y="158" class="k">Host</text><text x="416" y="158" class="v">Xelerate | Tecehm</text>
+  <text x="324" y="158" class="k">Host</text><text x="416" y="158" class="v">Xelerate | Techem</text>
   <text x="324" y="178" class="k">Kernel</text><text x="416" y="178" class="v">typescript 5.x</text>
   <text x="324" y="198" class="k">Since</text><text x="416" y="198" class="v">2018-07-02</text>
   <text x="324" y="218" class="k">Shell</text><text x="416" y="218" class="v">zsh + claude-code</text>
